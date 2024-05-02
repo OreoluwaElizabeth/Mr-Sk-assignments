@@ -1,3 +1,4 @@
+import utils.session
 def get_card_type(number):
     if number.startswith("4"):
         return "Visa"
